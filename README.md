@@ -1,4 +1,4 @@
-# Hi, I'm [Harsh Lokhande]
+# Hi, I'm Harsh Lokhande
 
 Aspiring Data Analyst working with Python, SQL, and Power BI. I build projects that turn data into clear, actionable insights.
 
