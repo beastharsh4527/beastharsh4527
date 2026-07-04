@@ -20,4 +20,4 @@ An interactive Power BI dashboard analysing sales and profit across regions, cat
 SQL analysis of retail data that uncovered a top-selling product was actually the biggest loss-maker.
 
 ## Connect
-[LinkedIn URL]  |  [Email]
+[https://www.linkedin.com/in/harsh-lokhande-61583828a/]  |  [harshlokhande3419@Ggmail.com]
