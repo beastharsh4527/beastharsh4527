@@ -7,16 +7,16 @@ Python (pandas, scikit-learn) | SQL | Power BI | Statistics | Machine Learning |
 
 ## Projects
 
-**Credit Card Fraud Detection** — [repo link]
+**Credit Card Fraud Detection** — 
 A machine learning model that detects fraud in a highly imbalanced dataset, tuned to catch 80% of fraud while keeping false alarms low.
 
-**Customer Segmentation** — [repo link]
+**Customer Segmentation** — 
 K-means clustering that groups customers into 5 segments and identifies an untapped high-income group.
 
-**Superstore Sales Dashboard** — [repo link]
+**Superstore Sales Dashboard** — 
 An interactive Power BI dashboard analysing sales and profit across regions, categories, and segments.
 
-**Superstore SQL Analysis** — [repo link]
+**Superstore SQL Analysis** — 
 SQL analysis of retail data that uncovered a top-selling product was actually the biggest loss-maker.
 
 ## Connect
